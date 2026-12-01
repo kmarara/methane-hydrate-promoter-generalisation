@@ -29,7 +29,7 @@ A random row split can place observations for the same molecule, or measurements
 
 ## Current status
 
-**Data audit and protocol specification.** The preliminary audit is documented in [docs/preliminary_data_audit.md](docs/preliminary_data_audit.md), the validation plan is in [docs/validation_protocol.md](docs/validation_protocol.md), the detailed grouping and leakage design is in [docs/split_design.md](docs/split_design.md), and the paper-specific research questions are in [docs/critical_reading_ok_park_2026.md](docs/critical_reading_ok_park_2026.md). The exploratory audit script is [scripts/audit_data.py](scripts/audit_data.py).
+**Data audit and protocol specification.** The preliminary audit is documented in [docs/preliminary_data_audit.md](docs/preliminary_data_audit.md), the validation plan is in [docs/validation_protocol.md](docs/validation_protocol.md), the detailed grouping and leakage design is in [docs/split_design.md](docs/split_design.md), and the paper-specific research questions are in [docs/critical_reading_ok_park_2026.md](docs/critical_reading_ok_park_2026.md), and the feature/architecture reconstruction with unresolved settings is in [docs/paper_aligned_reconstruction.md](docs/paper_aligned_reconstruction.md). The exploratory audit script is [scripts/audit_data.py](scripts/audit_data.py).
 
 No model has been trained and no predictive performance has been measured yet.
 
