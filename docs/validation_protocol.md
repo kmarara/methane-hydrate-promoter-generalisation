@@ -2,45 +2,57 @@
 
 ## Objective
 
-Test whether pressure-stratified random cross-validation provides an optimistic estimate of predictive performance relative to validation on unseen promoter molecules and unseen literature sources.
+Test whether pressure-stratified row-wise cross-validation provides an optimistic estimate of predictive performance relative to evaluation on unseen promoter molecules and unseen literature sources. The comparison is about the scope of generalisation being measured, not an assumption that the published evaluation is erroneous.
 
 ## Prediction target
 
-Methane-hydrate equilibrium pressure in MPa. If the published target transformation is reproduced, model in log-pressure space and report predictions and errors after inverse transformation in MPa. Metrics must be computed in clearly identified spaces.
+Methane-hydrate equilibrium pressure in MPa. If the published target transformation is reproduced, train in log-pressure space and report predictions and errors after inverse transformation in MPa. Identify the metric space explicitly.
 
 ## Evaluation tracks
 
 ### A. Paper-aligned row-wise baseline
 
-Implement stratified seven-fold cross-validation using empirical quantile bins of raw pressure, matching the supplementary information as closely as possible. Record exact binning, fold construction, random seed, and all preprocessing. This is a paper-aligned reimplementation unless the authors' code and complete settings are obtained.
+Implement pressure-quantile-stratified seven-fold cross-validation as described in the supplementary information, matching known details and documenting unspecified implementation choices. This is a paper-aligned reimplementation unless the authors' code and complete settings are obtained.
+
+Audit molecule and measurement-cluster overlap across folds. In addition to the literal row-wise baseline, consider a duplicate-cluster-constrained sensitivity baseline if primary-source checking identifies repeated representations of the same measurement.
 
 ### B. Promoter-held-out validation
 
-Assign all observations belonging to one canonical molecular identity to the same fold. No observation for a held-out molecule may occur in training. Report molecule counts and observation counts per fold.
+Assign all observations for a verified molecular identity to the same fold. No observation for a held-out molecule may occur in training. Chemical identity must be structure-verified; IUPAC-name string normalisation is not sufficient. Report molecule and observation counts, pressure distributions, and group-size imbalance per fold.
 
 ### C. Source-held-out validation
 
-Assign all observations from a given source DOI to the same fold. No observation from a held-out DOI may occur in training. Report DOI counts and observation counts per fold.
+Assign all observations from a DOI to the same fold. Where primary-source checking confirms the same underlying measurement has been reproduced across multiple DOI records, link those source groups so the measurement cannot cross train/test boundaries. A DOI-held-out result tests unseen-publication transfer, not necessarily unseen-laboratory or unseen-protocol transfer.
 
 ### D. Optional joint holdout
 
-Only after A-C are stable, consider a stricter split that holds out both molecular identities and sources. Define the assignment algorithm before evaluating model performance.
+Only after A-C are stable, consider a split that holds out both molecular identities and publication sources. Define the grouping graph and assignment algorithm before looking at performance. If connected components make a balanced seven-fold split infeasible, report that limitation and use a predeclared alternative rather than breaking groups.
 
-## Leakage controls
+The full split design, identifiers, leakage checks, and release gate are specified in [split_design.md](split_design.md).
 
-- Fit all data-dependent transformations on each training fold only.
-- Keep duplicate/overlapping observations in the same fold where their provenance indicates shared underlying measurements.
-- Do not use row-level random splitting for the promoter/source holdout tracks.
+## Provenance and leakage controls
+
+Maintain distinct identifiers for observation, verified molecular identity, DOI source, and confirmed measurement lineage. Preserve original source fields unchanged.
+
+- Fit imputation, scaling, feature selection, and learned transformations on each training fold only.
+- Keep confirmed duplicate representations of the same measurement in the same fold.
+- Do not use row-level random splitting for molecule- or source-held-out tracks.
 - Ensure the target is not inadvertently included among input features.
-- Report overlap diagnostics for molecule IDs, DOI values, and exact/near-duplicate measurement keys.
+- Report overlap diagnostics for molecule IDs, DOI values, and measurement clusters.
+- Tune hyperparameters within the training portion of outer evaluation, or freeze them before evaluation.
+- Use identical outer folds for all model comparisons.
 
-## Metrics
+## Metrics and uncertainty
 
-At minimum report MAE, RMSE, and R-squared in MPa on held-out observations, alongside log-pressure metrics if the model is trained in log space. Aggregate out-of-fold predictions before calculating overall metrics. Also report per-molecule and per-source error distributions so large groups do not conceal poor transfer to smaller groups.
+At minimum report MAE and RMSE in MPa, with R-squared and its limitations stated for small or narrow-range test folds. If training in log space, also report log-space metrics. Preserve out-of-fold predictions and calculate pooled metrics from all held-out predictions; do not treat the arithmetic mean of fold R-squared values as pooled R-squared.
 
-## Reproducibility and interpretation
+Report fold-level, per-molecule, and per-source error distributions. Examine whether results are dominated by a few heavily represented molecules or publications. If group assignment is stochastic, predeclare seeds and report variability across repeated assignments.
 
-Fix and record seeds, software versions, fold assignments, and model configuration. Distinguish the reproduced baseline from an approximate reimplementation. Do not interpret better row-wise performance as evidence of generalisation to unseen molecules or sources. Do not claim promoter/non-promoter classification because the supplied data are promoter observations, not a labelled positive/negative screening set.
+## Interpretation
+
+Compare the row-wise, molecule-held-out, and source-held-out results. Investigate whether any performance gap is associated with chemical similarity, source concentration, repeated measurements, experimental-condition coverage, or pressure-range shift. A gap alone does not prove that the published model is invalid or identify a specific leakage mechanism.
+
+Do not claim promoter/non-promoter classification: the supplied dataset consists of promoter observations and does not provide a labelled negative screening set. Do not extend conclusions to hydrate kinetics, gas uptake, cage occupancy, storage capacity, or other guest gases.
 
 ## Status
 
