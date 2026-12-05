@@ -66,10 +66,10 @@ The largest DOI group contributes 16.7% of all observations. The most represente
 
 A key based on text-normalised name, concentration, pressure, and temperature identifies **7 repeated-key groups involving 14 rows**:
 
-- Six Pyrrolidine P–T points appear twice, with different source/table labels (`Table 1` and `Table 4.1`). The records include two DOI groups: a journal article and a thesis.
-- One Tetrahydropyran point appears under two DOI strings: `10.1016/j.jct.2015.08.034` and `10.1016/j.jct.2015.08.037`.
+- Six Pyrrolidine P–T points appear twice, with different source/table labels (`Table 1` and `Table 4.1`). Within each repeated pair the DOI strings match, but the first three pairs carry the 2021 journal-article DOI and the last three carry the 2020 Chulalongkorn thesis DOI. The paired rows also differ in year and author formatting.
+- One Tetrahydropyran point appears twice at 5.56 mol%, 4.20 MPa, and 295.1 K, under `10.1016/j.jct.2015.08.034` and `10.1016/j.jct.2015.08.037`. The former is the relevant hydrate-equilibrium paper; the latter resolves to an unrelated paper on enthalpies of solution of C-alkylresorcin[4]arenes, making a DOI metadata error plausible.
 
-These are **candidate lineage matches**, not confirmed duplicates. Matching rounded conditions are not sufficient to establish that two rows represent the same experiment. Primary-source inspection is required before assigning a shared `measurement_cluster_id` or excluding records.
+These remain **candidate lineage/provenance issues**, not confirmed duplicates or approved metadata corrections. Matching conditions alone are insufficient to establish shared experimental lineage. See the [row-level review](measurement_lineage_review.md) and [candidate register](../data/metadata/measurement_lineage_candidates.csv). Primary-source comparison is required before assigning a shared `measurement_cluster_id`, correcting a DOI, or excluding any record.
 
 ## Reproducibility
 
