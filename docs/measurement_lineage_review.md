@@ -19,7 +19,7 @@ All six pairs have the same promoter, concentration (5.56 mol%), pressure, and t
 
 The DOI metadata is inconsistent across the series: the first three pairs carry the journal-article DOI (10.1016/j.jngse.2021.104322), while the last three pairs carry the thesis DOI (10.58837/CHULA.THE.2020.360). In every pair, the two rows nevertheless share the same DOI string despite having different source-table labels and publication years.
 
-The public Chulalongkorn ETD record confirms that Siravich Junthong's 2020 master's thesis has the title *Pyrrolidine as a Promoter for Methane Hydrate Formation: Comparative Study on the Thermodynamics, Kinetics, and Morphology with Tetrahydrofuran*, and lists DOI 10.58837/CHULA.THE.2020.360. The 2021 journal article by Junthong and co-authors has the closely corresponding title *Effects of pyrrolidine on methane hydrate formation: Thermodynamic, kinetic, and morphology perspectives* and DOI 10.1016/j.jngse.2021.104322.
+The [official Chulalongkorn ETD record](https://digital.car.chula.ac.th/chulaetd/272/) confirms that Siravich Junthong's 2020 master's thesis has the title *Pyrrolidine as a Promoter for Methane Hydrate Formation: Comparative Study on the Thermodynamics, Kinetics, and Morphology with Tetrahydrofuran*, and lists DOI 10.58837/CHULA.THE.2020.360. The [2021 journal article](https://doi.org/10.1016/j.jngse.2021.104322) by Junthong and co-authors has the closely corresponding title *Effects of pyrrolidine on methane hydrate formation: Thermodynamic, kinetic, and morphology perspectives* and DOI 10.1016/j.jngse.2021.104322.
 
 These facts make thesis/article reuse a plausible explanation, but they do not prove that the two tables contain the same source data. The original thesis PDF and journal article table must be compared before the six pairs are assigned a shared measurement-lineage identifier.
 
@@ -30,9 +30,9 @@ Two rows match exactly at 5.56 mol%, 4.20 MPa, and 295.1 K. Both are attributed 
 - Source row 923: DOI 10.1016/j.jct.2015.08.034.
 - Source row 924: DOI 10.1016/j.jct.2015.08.037.
 
-DOI 10.1016/j.jct.2015.08.034 is the 2016 *Journal of Chemical Thermodynamics* paper *Clathrate hydrate formation in (methane, carbon dioxide or nitrogen + tetrahydropyran or furan + water) system: Thermodynamic and kinetic study*. It reports hydrate dissociation data for methane/CO2/N2 with tetrahydropyran or furan.
+DOI [10.1016/j.jct.2015.08.034](https://doi.org/10.1016/j.jct.2015.08.034) is the 2016 *Journal of Chemical Thermodynamics* paper *Clathrate hydrate formation in (methane, carbon dioxide or nitrogen + tetrahydropyran or furan + water) system: Thermodynamic and kinetic study*. It reports hydrate dissociation data for methane/CO2/N2 with tetrahydropyran or furan.
 
-DOI 10.1016/j.jct.2015.08.037 is a different 2016 *Journal of Chemical Thermodynamics* paper on enthalpies of solution of C-alkylresorcin[4]arenes in alcohols. It is not a methane-hydrate paper. This makes the second DOI a strong candidate for a transcription or metadata error, rather than evidence of a second independent experiment.
+DOI [10.1016/j.jct.2015.08.037](https://doi.org/10.1016/j.jct.2015.08.037) is a different 2016 *Journal of Chemical Thermodynamics* paper on enthalpies of solution of C-alkylresorcin[4]arenes in alcohols. It is not a methane-hydrate paper. This makes the second DOI a strong candidate for a transcription or metadata error, rather than evidence of a second independent experiment.
 
 The exact row match and same author/table label strengthen that interpretation, but the source table must still be checked. Do not silently replace the DOI or delete either row.
 
