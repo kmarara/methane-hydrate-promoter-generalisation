@@ -16,7 +16,7 @@ Cyclopentylamine,18,CID_2906,2906,C1CCC(C1)N,NISGSNTVMOOSJQ-UHFFFAOYSA-N,verifie
 Trimethylene oxide,18,,,,,,,
 tert-Butylamine,18,,,,,,,
 Dimethylamine,17,,,,,,,
-Methyl cyclopentane,17,,,,,,,
+Methyl cyclopentane,17,CID_7296,7296,CC1CCCC1,GDOPTJXRTPNYNR-UHFFFAOYSA-N,verified_alias_candidate,https://pubchem.ncbi.nlm.nih.gov/compound/7296,PubChem lists Methyl cyclopentane as a synonym; confirm experimental-source spelling before final alias acceptance.
 "2,2-Dimethylpentane",16,,,,,,,
 Ethylamine,16,,,,,,,
 Tetrahydropyran,15,CID_8894,8894,C1CCOCC1,DHXVGJBLRPWPCS-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8894,PubChem lists tetrahydropyran as a synonym of oxane.
@@ -32,7 +32,7 @@ Cyclobutanone,11,CID_14496,14496,C1CC(=O)C1,SHQSVMDWKBRBGB-UHFFFAOYSA-N,verified
 Cyclohexane,10,CID_8078,8078,C1CCCCC1,XDTMQSROBMDMFD-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8078,PubChem compound record for cyclohexane.
 "1,2-Epoxy-isobutane",9,,,,,,,
 Cyclopentane,9,CID_9253,9253,C1CCCC1,RGSFGYAAUTVSQA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9253,PubChem compound record for cyclopentane.
-Methylcyclopentane,9,,,,,,,
+Methylcyclopentane,9,CID_7296,7296,CC1CCCC1,GDOPTJXRTPNYNR-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7296,PubChem compound record for methylcyclopentane.
 Cycloheptane,8,,,,,,,
 Cycloheptanone,8,,,,,,,
 Oxacycloheptane,8,,,,,,,
