@@ -28,6 +28,9 @@ This is an extension of the published evaluation, not an assumption that the ori
 4. [Critical reading memo](docs/critical_reading_ok_park_2026.md): what the paper establishes and the questions this project will test.
 5. [Paper-aligned reconstruction](docs/paper_aligned_reconstruction.md): known model details and unresolved implementation settings.
 6. [Audit script](scripts/audit_data.py): reproducible structural checks.
+7. [Chemical identity reconciliation](docs/chemical_identity_reconciliation.md): initial PubChem-backed promoter identity register and validation procedure.
+8. [Promoter identity register](data/metadata/promoter_identity_register.csv): source names, observation counts, structure identifiers, and mapping status.
+9. [Identity register validator](scripts/validate_identity_register.py): RDKit checks for SMILES and InChIKey consistency.
 
 ## Evaluation plan
 
