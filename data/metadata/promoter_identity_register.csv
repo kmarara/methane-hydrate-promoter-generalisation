@@ -20,18 +20,18 @@ Methyl cyclopentane,17,,,,,,,
 "2,2-Dimethylpentane",16,,,,,,,
 Ethylamine,16,,,,,,,
 Tetrahydropyran,15,CID_8894,8894,C1CCOCC1,DHXVGJBLRPWPCS-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8894,PubChem lists tetrahydropyran as a synonym of oxane.
-"1,3-dioxane",14,,,,,,,
-Cyclopentanol,14,,,,,,,
-Diethylamine,14,,,,,,,
-Diisopropylamine,14,,,,,,,
-methylcyclohexane,14,,,,,,,
-Propylene oxide,12,,,,,,,
+"1,3-dioxane",14,CID_10450,10450,C1COCOC1,VDFVNEFVBPFDSB-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/10450,PubChem compound record for 1,3-dioxane.
+Cyclopentanol,14,CID_7298,7298,C1CCC(C1)O,XCIXKGXIYUWCLL-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7298,PubChem compound record for cyclopentanol.
+Diethylamine,14,CID_8021,8021,CCNCC,HPNMFZURTQLUMO-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8021,PubChem compound record for diethylamine.
+Diisopropylamine,14,CID_7912,7912,CC(C)NC(C)C,UAOMVDZJSHZZME-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7912,PubChem compound record for diisopropylamine.
+methylcyclohexane,14,CID_7962,7962,CC1CCCCC1,UAEPNZWRGJTJPN-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7962,PubChem compound record for methylcyclohexane.
+Propylene oxide,12,CID_6378,6378,CC1CO1,GOOHAUXETOMSMM-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6378,PubChem synonym match; IUPAC name 2-methyloxirane.
 Pyrrolidine,12,CID_31268,31268,C1CCNC1,RWRDLPDLKQPQOW-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31268,PubChem compound record for pyrrolidine.
-Tetrahydrothiophene,12,,,,,,,
-Cyclobutanone,11,,,,,,,
-Cyclohexane,10,,,,,,,
+Tetrahydrothiophene,12,CID_1127,1127,C1CCSC1,RAOIDOHSFRTOEL-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/1127,PubChem synonym match; IUPAC name thiolane.
+Cyclobutanone,11,CID_14496,14496,C1CC(=O)C1,SHQSVMDWKBRBGB-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/14496,PubChem compound record for cyclobutanone.
+Cyclohexane,10,CID_8078,8078,C1CCCCC1,XDTMQSROBMDMFD-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8078,PubChem compound record for cyclohexane.
 "1,2-Epoxy-isobutane",9,,,,,,,
-Cyclopentane,9,,,,,,,
+Cyclopentane,9,CID_9253,9253,C1CCCC1,RGSFGYAAUTVSQA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9253,PubChem compound record for cyclopentane.
 Methylcyclopentane,9,,,,,,,
 Cycloheptane,8,,,,,,,
 Cycloheptanone,8,,,,,,,
