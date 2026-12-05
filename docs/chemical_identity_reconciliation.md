@@ -11,10 +11,10 @@ The promoter identity register preserves every original name string and its obse
 - 88 distinct source name strings.
 - 26 PubChem-supported structure records across 26 distinct InChIKeys.
 - 2 additional spelling/capitalisation aliases marked as provisional candidates.
-- 77 name strings unresolved.
-- 313 observations covered by populated verified or provisional entries; 667 observations remain unresolved.
+- 60 name strings unresolved.
+- 603 observations covered by populated verified or provisional entries; 377 observations remain unresolved.
 
-The 208 observations are not 208 independent molecules. Repeated measurements are why structure-based grouping is required.
+The 603 observations are not 603 independent molecules. Repeated measurements are why structure-based grouping is required.
 
 ## Initial structure matches
 
