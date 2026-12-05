@@ -9,7 +9,7 @@ Data S1 contains 980 observations and 88 distinct IUPAC-name strings, while the 
 The promoter identity register preserves every original name string and its observation count. Structure fields are populated only where a PubChem record provides a matching name/structure reference.
 
 - 88 distinct source name strings.
-- 16 PubChem-supported structure records across 16 distinct InChIKeys.
+- 26 PubChem-supported structure records across 26 distinct InChIKeys.
 - 2 additional spelling/capitalisation aliases marked as provisional candidates.
 - 77 name strings unresolved.
 - 313 observations covered by populated verified or provisional entries; 667 observations remain unresolved.
@@ -36,8 +36,18 @@ The 208 observations are not 208 independent molecules. Repeated measurements ar
 | Cyclohexylamine | 7965 | C1CCC(CC1)N | PAFZNILMFXTMIY-UHFFFAOYSA-N | PubChem synonym match |
 | Cyclooctane | 9266 | C1CCCCCCC1 | WJTCGQSWYFHTAC-UHFFFAOYSA-N | PubChem name match |
 | Cyclopentylamine | 2906 | C1CCC(C1)N | NISGSNTVMOOSJQ-UHFFFAOYSA-N | PubChem synonym match |
+| 1,3-Dioxane | 10450 | C1COCOC1 | VDFVNEFVBPFDSB-UHFFFAOYSA-N | PubChem name match |
+| Cyclopentanol | 7298 | C1CCC(C1)O | XCIXKGXIYUWCLL-UHFFFAOYSA-N | PubChem name match |
+| Diethylamine | 8021 | CCNCC | HPNMFZURTQLUMO-UHFFFAOYSA-N | PubChem name match |
+| Diisopropylamine | 7912 | CC(C)NC(C)C | UAOMVDZJSHZZME-UHFFFAOYSA-N | PubChem name match |
+| Methylcyclohexane | 7962 | CC1CCCCC1 | UAEPNZWRGJTJPN-UHFFFAOYSA-N | PubChem name match |
+| Propylene oxide | 6378 | CC1CO1 | GOOHAUXETOMSMM-UHFFFAOYSA-N | PubChem synonym match |
+| Tetrahydrothiophene | 1127 | C1CCSC1 | RAOIDOHSFRTOEL-UHFFFAOYSA-N | PubChem synonym match |
+| Cyclobutanone | 14496 | C1CC(=O)C1 | SHQSVMDWKBRBGB-UHFFFAOYSA-N | PubChem name match |
+| Cyclohexane | 8078 | C1CCCCC1 | XDTMQSROBMDMFD-UHFFFAOYSA-N | PubChem name match |
+| Cyclopentane | 9253 | C1CCCC1 | RGSFGYAAUTVSQA-UHFFFAOYSA-N | PubChem name match |
 
-PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/12586, https://pubchem.ncbi.nlm.nih.gov/compound/8452, https://pubchem.ncbi.nlm.nih.gov/compound/8081, https://pubchem.ncbi.nlm.nih.gov/compound/6562, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894, https://pubchem.ncbi.nlm.nih.gov/compound/6386, https://pubchem.ncbi.nlm.nih.gov/compound/8028, https://pubchem.ncbi.nlm.nih.gov/compound/31256, https://pubchem.ncbi.nlm.nih.gov/compound/7360, https://pubchem.ncbi.nlm.nih.gov/compound/7965, https://pubchem.ncbi.nlm.nih.gov/compound/9266, and https://pubchem.ncbi.nlm.nih.gov/compound/2906.
+PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/12586, https://pubchem.ncbi.nlm.nih.gov/compound/8452, https://pubchem.ncbi.nlm.nih.gov/compound/8081, https://pubchem.ncbi.nlm.nih.gov/compound/6562, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894, https://pubchem.ncbi.nlm.nih.gov/compound/6386, https://pubchem.ncbi.nlm.nih.gov/compound/8028, https://pubchem.ncbi.nlm.nih.gov/compound/31256, https://pubchem.ncbi.nlm.nih.gov/compound/7360, https://pubchem.ncbi.nlm.nih.gov/compound/7965, https://pubchem.ncbi.nlm.nih.gov/compound/9266, and https://pubchem.ncbi.nlm.nih.gov/compound/2906, https://pubchem.ncbi.nlm.nih.gov/compound/10450, https://pubchem.ncbi.nlm.nih.gov/compound/7298, https://pubchem.ncbi.nlm.nih.gov/compound/8021, https://pubchem.ncbi.nlm.nih.gov/compound/7912, https://pubchem.ncbi.nlm.nih.gov/compound/7962, https://pubchem.ncbi.nlm.nih.gov/compound/6378, https://pubchem.ncbi.nlm.nih.gov/compound/1127, https://pubchem.ncbi.nlm.nih.gov/compound/14496, https://pubchem.ncbi.nlm.nih.gov/compound/8078, and https://pubchem.ncbi.nlm.nih.gov/compound/9253.
 
 The 1.4-dioxane and lowercase tetrahydropyran rows are marked verified_alias_candidate. Their proposed structures match the corresponding PubChem records, but source spellings should be checked against the original literature before they are treated as final aliases.
 
@@ -58,4 +68,4 @@ The script uses RDKit to parse populated SMILES strings, recalculate InChIKeys, 
 5. Review stereochemistry, mixtures, salts, and ambiguous names against original source papers.
 6. Record evidence and reviewer decisions for every alias merge.
 
-This is an initial reconciliation pass, not a completed identity audit. The next work is to resolve the remaining high-frequency names first, then investigate less frequent and potentially stereochemically ambiguous entries.
+This is an initial reconciliation pass, not a completed identity audit. The next work is to resolve the remaining names, prioritising methylcyclopentane spelling variants, the ambiguous 1,2-epoxy-isobutane label, and stereochemically specified compounds, then investigate less frequent entries.
