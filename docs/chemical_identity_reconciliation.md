@@ -14,7 +14,7 @@ The promoter identity register preserves every original name string and its obse
 - 57 name strings unresolved.
 - 638 observations covered by populated verified or provisional entries; 342 observations remain unresolved.
 
-The 603 observations are not 603 independent molecules. Repeated measurements are why structure-based grouping is required.
+The 638 observations are not 638 independent molecules. Repeated measurements are why structure-based grouping is required.
 
 ## Initial structure matches
 
