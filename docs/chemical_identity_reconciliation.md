@@ -9,10 +9,10 @@ Data S1 contains 980 observations and 88 distinct IUPAC-name strings, while the 
 The promoter identity register preserves every original name string and its observation count. Structure fields are populated only where a PubChem record provides a matching name/structure reference.
 
 - 88 distinct source name strings.
-- 5 PubChem-supported structure records across 5 distinct InChIKeys.
+- 9 PubChem-supported structure records across 9 distinct InChIKeys.
 - 2 additional spelling/capitalisation aliases marked as provisional candidates.
-- 81 name strings unresolved.
-- 208 observations covered by populated verified or provisional entries; 772 observations remain unresolved.
+- 77 name strings unresolved.
+- 313 observations covered by populated verified or provisional entries; 667 observations remain unresolved.
 
 The 208 observations are not 208 independent molecules. Repeated measurements are why structure-based grouping is required.
 
@@ -23,10 +23,14 @@ The 208 observations are not 208 independent molecules. Repeated measurements ar
 | 1-Propanol | 1031 | CCCO | BDERNNFJNOPAEC-UHFFFAOYSA-N | PubChem name match |
 | 2-Propanol | 3776 | CC(C)O | KFZMGEQAYNKOFK-UHFFFAOYSA-N | PubChem name match |
 | 1,4-Dioxane | 31275 | C1COCCO1 | RYHBNJHYFVUHQT-UHFFFAOYSA-N | PubChem name match |
+| 1,3-Dioxolane | 12586 | C1COCO1 | WNXJIVFYUVYPPR-UHFFFAOYSA-N | PubChem name match |
+| Cyclopentanone | 8452 | C1CCC(=O)C1 | BGTOWKSIORTVQH-UHFFFAOYSA-N | PubChem name match |
+| 1,3,5-Trioxane | 8081 | C1OCOCO1 | BGJSXRVXTHVRSN-UHFFFAOYSA-N | PubChem name match |
+| Methacrolein | 6562 | CC(=C)C=O | STNJBCKSHOAVAJ-UHFFFAOYSA-N | PubChem name match |
 | Pyrrolidine | 31268 | C1CCNC1 | RWRDLPDLKQPQOW-UHFFFAOYSA-N | PubChem name match |
 | Tetrahydropyran | 8894 | C1CCOCC1 | DHXVGJBLRPWPCS-UHFFFAOYSA-N | PubChem synonym match |
 
-PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894.
+PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/12586, https://pubchem.ncbi.nlm.nih.gov/compound/8452, https://pubchem.ncbi.nlm.nih.gov/compound/8081, https://pubchem.ncbi.nlm.nih.gov/compound/6562, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894.
 
 The 1.4-dioxane and lowercase tetrahydropyran rows are marked verified_alias_candidate. Their proposed structures match the corresponding PubChem records, but source spellings should be checked against the original literature before they are treated as final aliases.
 
