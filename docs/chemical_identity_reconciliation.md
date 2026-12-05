@@ -9,10 +9,10 @@ Data S1 contains 980 observations and 88 distinct IUPAC-name strings, while the 
 The promoter identity register preserves every original name string and its observation count. Structure fields are populated only where a PubChem record provides a matching name/structure reference.
 
 - 88 distinct source name strings.
-- 26 PubChem-supported structure records across 26 distinct InChIKeys.
-- 2 additional spelling/capitalisation aliases marked as provisional candidates.
-- 60 name strings unresolved.
-- 603 observations covered by populated verified or provisional entries; 377 observations remain unresolved.
+- 27 PubChem-supported structure records across 27 distinct InChIKeys.
+- 3 additional spelling/capitalisation aliases marked as provisional candidates.
+- 58 name strings unresolved.
+- 629 observations covered by populated verified or provisional entries; 351 observations remain unresolved.
 
 The 603 observations are not 603 independent molecules. Repeated measurements are why structure-based grouping is required.
 
@@ -46,8 +46,10 @@ The 603 observations are not 603 independent molecules. Repeated measurements ar
 | Cyclobutanone | 14496 | C1CC(=O)C1 | SHQSVMDWKBRBGB-UHFFFAOYSA-N | PubChem name match |
 | Cyclohexane | 8078 | C1CCCCC1 | XDTMQSROBMDMFD-UHFFFAOYSA-N | PubChem name match |
 | Cyclopentane | 9253 | C1CCCC1 | RGSFGYAAUTVSQA-UHFFFAOYSA-N | PubChem name match |
+| Methylcyclopentane | 7296 | CC1CCCC1 | GDOPTJXRTPNYNR-UHFFFAOYSA-N | PubChem name match |
+| Methyl cyclopentane | 7296 | CC1CCCC1 | GDOPTJXRTPNYNR-UHFFFAOYSA-N | Provisional PubChem synonym alias |
 
-PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/12586, https://pubchem.ncbi.nlm.nih.gov/compound/8452, https://pubchem.ncbi.nlm.nih.gov/compound/8081, https://pubchem.ncbi.nlm.nih.gov/compound/6562, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894, https://pubchem.ncbi.nlm.nih.gov/compound/6386, https://pubchem.ncbi.nlm.nih.gov/compound/8028, https://pubchem.ncbi.nlm.nih.gov/compound/31256, https://pubchem.ncbi.nlm.nih.gov/compound/7360, https://pubchem.ncbi.nlm.nih.gov/compound/7965, https://pubchem.ncbi.nlm.nih.gov/compound/9266, and https://pubchem.ncbi.nlm.nih.gov/compound/2906, https://pubchem.ncbi.nlm.nih.gov/compound/10450, https://pubchem.ncbi.nlm.nih.gov/compound/7298, https://pubchem.ncbi.nlm.nih.gov/compound/8021, https://pubchem.ncbi.nlm.nih.gov/compound/7912, https://pubchem.ncbi.nlm.nih.gov/compound/7962, https://pubchem.ncbi.nlm.nih.gov/compound/6378, https://pubchem.ncbi.nlm.nih.gov/compound/1127, https://pubchem.ncbi.nlm.nih.gov/compound/14496, https://pubchem.ncbi.nlm.nih.gov/compound/8078, and https://pubchem.ncbi.nlm.nih.gov/compound/9253.
+PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/12586, https://pubchem.ncbi.nlm.nih.gov/compound/8452, https://pubchem.ncbi.nlm.nih.gov/compound/8081, https://pubchem.ncbi.nlm.nih.gov/compound/6562, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894, https://pubchem.ncbi.nlm.nih.gov/compound/6386, https://pubchem.ncbi.nlm.nih.gov/compound/8028, https://pubchem.ncbi.nlm.nih.gov/compound/31256, https://pubchem.ncbi.nlm.nih.gov/compound/7360, https://pubchem.ncbi.nlm.nih.gov/compound/7965, https://pubchem.ncbi.nlm.nih.gov/compound/9266, and https://pubchem.ncbi.nlm.nih.gov/compound/2906, https://pubchem.ncbi.nlm.nih.gov/compound/10450, https://pubchem.ncbi.nlm.nih.gov/compound/7298, https://pubchem.ncbi.nlm.nih.gov/compound/8021, https://pubchem.ncbi.nlm.nih.gov/compound/7912, https://pubchem.ncbi.nlm.nih.gov/compound/7962, https://pubchem.ncbi.nlm.nih.gov/compound/6378, https://pubchem.ncbi.nlm.nih.gov/compound/1127, https://pubchem.ncbi.nlm.nih.gov/compound/14496, https://pubchem.ncbi.nlm.nih.gov/compound/8078, and https://pubchem.ncbi.nlm.nih.gov/compound/9253, and https://pubchem.ncbi.nlm.nih.gov/compound/7296.
 
 The 1.4-dioxane and lowercase tetrahydropyran rows are marked verified_alias_candidate. Their proposed structures match the corresponding PubChem records, but source spellings should be checked against the original literature before they are treated as final aliases.
 
