@@ -3,16 +3,16 @@ original_name,observations,molecule_id,pubchem_cid,canonical_smiles,inchikey,map
 1-Propanol,68,CID_1031,1031,CCCO,BDERNNFJNOPAEC-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/1031,PubChem lists 1-propanol as a synonym; structure identifiers recorded from PubChem.
 "1,4-Dioxane",39,CID_31275,31275,C1COCCO1,RYHBNJHYFVUHQT-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31275,"PubChem compound record for 1,4-dioxane."
 "1,3-Dioxolane",36,CID_12586,12586,C1COCO1,WNXJIVFYUVYPPR-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/12586,PubChem compound record for 1,3-dioxolane.
-2-Methyl-2-propanol,35,,,,,,,
-Tetrahydrofuran,35,,,,,,,
+2-Methyl-2-propanol,35,CID_6386,6386,CC(C)(C)O,DKGAVHZHDRPRBM-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6386,PubChem lists 2-methyl-2-propanol as a synonym of tert-butanol.
+Tetrahydrofuran,35,CID_8028,8028,C1CCOC1,WYURNTSHIVDZCO-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8028,PubChem lists tetrahydrofuran as a synonym; IUPAC name oxolane.
 Cyclopentanone,27,CID_8452,8452,C1CCC(=O)C1,BGTOWKSIORTVQH-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8452,PubChem compound record for cyclopentanone.
 "1,3,5-Trioxane",21,CID_8081,8081,C1OCOCO1,BGJSXRVXTHVRSN-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8081,PubChem compound record for 1,3,5-trioxane.
-4-Hydroxy-4-methyl-2-pentanone,21,,,,,,,
+4-Hydroxy-4-methyl-2-pentanone,21,CID_31256,31256,CC(=O)CC(C)(C)O,SWXVUIWOUIDPGS-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31256,PubChem synonym match; compound title diacetone alcohol.
 Methacrolein,21,CID_6562,6562,CC(=C)C=O,STNJBCKSHOAVAJ-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6562,PubChem lists methacrolein and 2-methylprop-2-enal as names for this structure.
-Oxolan-2-ylmethanol,21,,,,,,,
-Cyclohexylamine,18,,,,,,,
-Cyclooctane,18,,,,,,,
-Cyclopentylamine,18,,,,,,,
+Oxolan-2-ylmethanol,21,CID_7360,7360,C1CC(OC1)CO,BSYVTEYKTMYBMK-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7360,PubChem IUPAC name match; compound title tetrahydrofurfuryl alcohol.
+Cyclohexylamine,18,CID_7965,7965,C1CCC(CC1)N,PAFZNILMFXTMIY-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7965,PubChem synonym match; IUPAC name cyclohexanamine.
+Cyclooctane,18,CID_9266,9266,C1CCCCCCC1,WJTCGQSWYFHTAC-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9266,PubChem compound record for cyclooctane.
+Cyclopentylamine,18,CID_2906,2906,C1CCC(C1)N,NISGSNTVMOOSJQ-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/2906,PubChem synonym match; IUPAC name cyclopentanamine.
 Trimethylene oxide,18,,,,,,,
 tert-Butylamine,18,,,,,,,
 Dimethylamine,17,,,,,,,
