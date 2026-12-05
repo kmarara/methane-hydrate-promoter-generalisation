@@ -1,0 +1,89 @@
+original_name,observations,molecule_id,pubchem_cid,canonical_smiles,inchikey,mapping_status,evidence_url,review_notes
+2-Propanol,69,CID_3776,3776,CC(C)O,KFZMGEQAYNKOFK-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/3776,PubChem lists 2-propanol as a synonym; structure identifiers recorded from PubChem.
+1-Propanol,68,CID_1031,1031,CCCO,BDERNNFJNOPAEC-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/1031,PubChem lists 1-propanol as a synonym; structure identifiers recorded from PubChem.
+"1,4-Dioxane",39,CID_31275,31275,C1COCCO1,RYHBNJHYFVUHQT-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31275,"PubChem compound record for 1,4-dioxane."
+"1,3-Dioxolane",36,CID_12586,12586,C1COCO1,WNXJIVFYUVYPPR-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/12586,PubChem compound record for 1,3-dioxolane.
+2-Methyl-2-propanol,35,CID_6386,6386,CC(C)(C)O,DKGAVHZHDRPRBM-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6386,PubChem lists 2-methyl-2-propanol as a synonym of tert-butanol.
+Tetrahydrofuran,35,CID_8028,8028,C1CCOC1,WYURNTSHIVDZCO-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8028,PubChem lists tetrahydrofuran as a synonym; IUPAC name oxolane.
+Cyclopentanone,27,CID_8452,8452,C1CCC(=O)C1,BGTOWKSIORTVQH-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8452,PubChem compound record for cyclopentanone.
+"1,3,5-Trioxane",21,CID_8081,8081,C1OCOCO1,BGJSXRVXTHVRSN-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8081,PubChem compound record for 1,3,5-trioxane.
+4-Hydroxy-4-methyl-2-pentanone,21,CID_31256,31256,CC(=O)CC(C)(C)O,SWXVUIWOUIDPGS-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31256,PubChem synonym match; compound title diacetone alcohol.
+Methacrolein,21,CID_6562,6562,CC(=C)C=O,STNJBCKSHOAVAJ-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6562,PubChem lists methacrolein and 2-methylprop-2-enal as names for this structure.
+Oxolan-2-ylmethanol,21,CID_7360,7360,C1CC(OC1)CO,BSYVTEYKTMYBMK-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7360,PubChem IUPAC name match; compound title tetrahydrofurfuryl alcohol.
+Cyclohexylamine,18,CID_7965,7965,C1CCC(CC1)N,PAFZNILMFXTMIY-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7965,PubChem synonym match; IUPAC name cyclohexanamine.
+Cyclooctane,18,CID_9266,9266,C1CCCCCCC1,WJTCGQSWYFHTAC-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9266,PubChem compound record for cyclooctane.
+Cyclopentylamine,18,CID_2906,2906,C1CCC(C1)N,NISGSNTVMOOSJQ-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/2906,PubChem synonym match; IUPAC name cyclopentanamine.
+Trimethylene oxide,18,,,,,,,
+tert-Butylamine,18,,,,,,,
+Dimethylamine,17,,,,,,,
+Methyl cyclopentane,17,CID_7296,7296,CC1CCCC1,GDOPTJXRTPNYNR-UHFFFAOYSA-N,verified_alias_candidate,https://pubchem.ncbi.nlm.nih.gov/compound/7296,PubChem lists Methyl cyclopentane as a synonym; confirm experimental-source spelling before final alias acceptance.
+"2,2-Dimethylpentane",16,,,,,,,
+Ethylamine,16,,,,,,,
+Tetrahydropyran,15,CID_8894,8894,C1CCOCC1,DHXVGJBLRPWPCS-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8894,PubChem lists tetrahydropyran as a synonym of oxane.
+"1,3-dioxane",14,CID_10450,10450,C1COCOC1,VDFVNEFVBPFDSB-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/10450,PubChem compound record for 1,3-dioxane.
+Cyclopentanol,14,CID_7298,7298,C1CCC(C1)O,XCIXKGXIYUWCLL-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7298,PubChem compound record for cyclopentanol.
+Diethylamine,14,CID_8021,8021,CCNCC,HPNMFZURTQLUMO-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8021,PubChem compound record for diethylamine.
+Diisopropylamine,14,CID_7912,7912,CC(C)NC(C)C,UAOMVDZJSHZZME-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7912,PubChem compound record for diisopropylamine.
+methylcyclohexane,14,CID_7962,7962,CC1CCCCC1,UAEPNZWRGJTJPN-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7962,PubChem compound record for methylcyclohexane.
+Propylene oxide,12,CID_6378,6378,CC1CO1,GOOHAUXETOMSMM-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/6378,PubChem synonym match; IUPAC name 2-methyloxirane.
+Pyrrolidine,12,CID_31268,31268,C1CCNC1,RWRDLPDLKQPQOW-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/31268,PubChem compound record for pyrrolidine.
+Tetrahydrothiophene,12,CID_1127,1127,C1CCSC1,RAOIDOHSFRTOEL-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/1127,PubChem synonym match; IUPAC name thiolane.
+Cyclobutanone,11,CID_14496,14496,C1CC(=O)C1,SHQSVMDWKBRBGB-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/14496,PubChem compound record for cyclobutanone.
+Cyclohexane,10,CID_8078,8078,C1CCCCC1,XDTMQSROBMDMFD-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8078,PubChem compound record for cyclohexane.
+"1,2-Epoxy-isobutane",9,CID_11208,11208,CC1(CO1)C,GELKGHVAFRCJNA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/11208,PubChem synonym match independently corroborated by NIST Chemistry WebBook; 2,2-dimethyloxirane.
+Cyclopentane,9,CID_9253,9253,C1CCCC1,RGSFGYAAUTVSQA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9253,PubChem compound record for cyclopentane.
+Methylcyclopentane,9,CID_7296,7296,CC1CCCC1,GDOPTJXRTPNYNR-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7296,PubChem compound record for methylcyclopentane.
+Cycloheptane,8,,,,,,,
+Cycloheptanone,8,,,,,,,
+Oxacycloheptane,8,,,,,,,
+Trimethylamine,8,,,,,,,
+"3,4-Dihydro-2H-pyran",7,,,,,,,
+3-Methyltetrahydrofuran,7,,,,,,,
+Thiazole,7,,,,,,,
+Trimethylene sulfide,7,,,,,,,
+2-Methyltetrahydrofuran,6,,,,,,,
+"4-Methyl-1,3-dioxane",6,,,,,,,
+"4-Methyl-1,3-dioxolane",6,,,,,,,
+Allyl alcohol,6,,,,,,,
+Allyl amine,6,,,,,,,
+But-3-en-1-ol,6,,,,,,,
+Cyclohexanone,6,,,,,,,
+Cyclopentanemethanol,6,,,,,,,
+Cyclopropanemethanol,6,,,,,,,
+Pinacolone,6,,,,,,,
+Pinacolyl alcohol,6,,,,,,,
+2-methyl-2-nitropropane,5,,,,,,,
+Neohexane,5,,,,,,,
+Oxolan-3-one,5,,,,,,,
+epoxycyclopentane,5,,,,,,,
+"(1R,2S)-1,2-dimethylcyclohexane",4,,,,,,,
+"1,2,5,6-diepoxycyclooctane",4,,,,,,,
+"1,2-epoxycyclooctane",4,,,,,,,
+1-Nitropropane,4,,,,,,,
+1.4-dioxane,4,CID_31275,31275,C1COCCO1,RYHBNJHYFVUHQT-UHFFFAOYSA-N,verified_alias_candidate,https://pubchem.ncbi.nlm.nih.gov/compound/31275,"Punctuation variant of 1,4-Dioxane; confirm original source spelling before final alias acceptance."
+"2,2,3-Trimethylbutane",4,,,,,,,
+"2,3-Dimethyl-1-butene",4,,,,,,,
+"2,3-Dimethylbutane",4,,,,,,,
+2-(Oxiran-2-yl)oxirane,4,,,,,,,
+2-Ethyloxirane,4,,,,,,,
+2-Nitropropane,4,,,,,,,
+2-tert-Butyloxirane,4,,,,,,,
+"3,3-Dimethyl-1-butene",4,,,,,,,
+"3,3-Dimethylpentane",4,,,,,,,
+"3,6-Dioxabicyclo[3.1.0]hexane",4,,,,,,,
+7-Oxabicyclo[2.2.1]heptane,4,,,,,,,
+7-Oxabicyclo[4.1.0]heptane,4,,,,,,,
+Cycloheptene,4,,,,,,,
+Nitroethane,4,,,,,,,
+Nitromethane,4,,,,,,,
+"cis-1,2-Dimethylcyclohexane",4,,,,,,,
+cis-Cyclooctene,4,,,,,,,
+nitrocyclohexane,4,,,,,,,
+nitrocyclopentane,4,,,,,,,
+"trans-2,3-dimethyloxirane",4,,,,,,,
+"2,4-Dimethylpentane",3,,,,,,,
+Diethyl ether,3,,,,,,,
+Diisopropyl ether,3,,,,,,,
+Furan,3,,,,,,,
+n-Pentane,3,,,,,,,
+tetrahydropyran,1,CID_8894,8894,C1CCOCC1,DHXVGJBLRPWPCS-UHFFFAOYSA-N,verified_alias_candidate,https://pubchem.ncbi.nlm.nih.gov/compound/8894,"Capitalisation variant of Tetrahydropyran; confirm original source spelling before final alias acceptance."
