@@ -30,7 +30,7 @@ Pyrrolidine,12,CID_31268,31268,C1CCNC1,RWRDLPDLKQPQOW-UHFFFAOYSA-N,verified_pubc
 Tetrahydrothiophene,12,CID_1127,1127,C1CCSC1,RAOIDOHSFRTOEL-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/1127,PubChem synonym match; IUPAC name thiolane.
 Cyclobutanone,11,CID_14496,14496,C1CC(=O)C1,SHQSVMDWKBRBGB-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/14496,PubChem compound record for cyclobutanone.
 Cyclohexane,10,CID_8078,8078,C1CCCCC1,XDTMQSROBMDMFD-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/8078,PubChem compound record for cyclohexane.
-"1,2-Epoxy-isobutane",9,,,,,,,
+"1,2-Epoxy-isobutane",9,CID_11208,11208,CC1(CO1)C,GELKGHVAFRCJNA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/11208,PubChem synonym match independently corroborated by NIST Chemistry WebBook; 2,2-dimethyloxirane.
 Cyclopentane,9,CID_9253,9253,C1CCCC1,RGSFGYAAUTVSQA-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/9253,PubChem compound record for cyclopentane.
 Methylcyclopentane,9,CID_7296,7296,CC1CCCC1,GDOPTJXRTPNYNR-UHFFFAOYSA-N,verified_pubchem_name,https://pubchem.ncbi.nlm.nih.gov/compound/7296,PubChem compound record for methylcyclopentane.
 Cycloheptane,8,,,,,,,
