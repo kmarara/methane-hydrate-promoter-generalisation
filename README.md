@@ -31,6 +31,8 @@ This is an extension of the published evaluation, not an assumption that the ori
 7. [Chemical identity reconciliation](docs/chemical_identity_reconciliation.md): initial PubChem-backed promoter identity register and validation procedure.
 8. [Promoter identity register](data/metadata/promoter_identity_register.csv): source names, observation counts, structure identifiers, and mapping status.
 9. [Identity register validator](scripts/validate_identity_register.py): RDKit checks for SMILES and InChIKey consistency.
+10. [Measurement-lineage review](docs/measurement_lineage_review.md): row-level assessment of seven repeated-key candidate groups.
+11. [Measurement-lineage candidate register](data/metadata/measurement_lineage_candidates.csv): the 14 source rows and their paired metadata.
 
 ## Evaluation plan
 
