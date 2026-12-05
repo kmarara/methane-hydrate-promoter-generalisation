@@ -1,0 +1,50 @@
+# Chemical identity reconciliation
+
+## Purpose
+
+Data S1 contains 980 observations and 88 distinct IUPAC-name strings, while the paper reports 86 promoter molecules. The difference cannot be resolved by punctuation or case normalisation alone. This register begins the structure-level reconciliation needed before promoter-held-out evaluation.
+
+## Register and current status
+
+The promoter identity register preserves every original name string and its observation count. Structure fields are populated only where a PubChem record provides a matching name/structure reference.
+
+- 88 distinct source name strings.
+- 5 PubChem-supported structure records across 5 distinct InChIKeys.
+- 2 additional spelling/capitalisation aliases marked as provisional candidates.
+- 81 name strings unresolved.
+- 208 observations covered by populated verified or provisional entries; 772 observations remain unresolved.
+
+The 208 observations are not 208 independent molecules. Repeated measurements are why structure-based grouping is required.
+
+## Initial structure matches
+
+| Source name | PubChem CID | Canonical SMILES | InChIKey | Status |
+|---|---:|---|---|---|
+| 1-Propanol | 1031 | CCCO | BDERNNFJNOPAEC-UHFFFAOYSA-N | PubChem name match |
+| 2-Propanol | 3776 | CC(C)O | KFZMGEQAYNKOFK-UHFFFAOYSA-N | PubChem name match |
+| 1,4-Dioxane | 31275 | C1COCCO1 | RYHBNJHYFVUHQT-UHFFFAOYSA-N | PubChem name match |
+| Pyrrolidine | 31268 | C1CCNC1 | RWRDLPDLKQPQOW-UHFFFAOYSA-N | PubChem name match |
+| Tetrahydropyran | 8894 | C1CCOCC1 | DHXVGJBLRPWPCS-UHFFFAOYSA-N | PubChem synonym match |
+
+PubChem records: https://pubchem.ncbi.nlm.nih.gov/compound/1031, https://pubchem.ncbi.nlm.nih.gov/compound/3776, https://pubchem.ncbi.nlm.nih.gov/compound/31275, https://pubchem.ncbi.nlm.nih.gov/compound/31268, and https://pubchem.ncbi.nlm.nih.gov/compound/8894.
+
+The 1.4-dioxane and lowercase tetrahydropyran rows are marked verified_alias_candidate. Their proposed structures match the corresponding PubChem records, but source spellings should be checked against the original literature before they are treated as final aliases.
+
+## Validation
+
+Run the following command from the repository root:
+
+    python scripts/validate_identity_register.py data/metadata/promoter_identity_register.csv
+
+The script uses RDKit to parse populated SMILES strings, recalculate InChIKeys, and check molecule-ID/structure consistency. A successful software check establishes internal structure-string consistency only. It does not establish that a PubChem record is the chemical intended by the experimental source.
+
+## Rules before modelling
+
+1. Preserve every source name exactly as supplied.
+2. Do not use name-normalised strings as molecule IDs.
+3. Assign final molecule IDs from structure-verified InChIKeys, retaining stereochemistry where relevant.
+4. Keep unresolved and provisional mappings out of the primary molecule-held-out benchmark.
+5. Review stereochemistry, mixtures, salts, and ambiguous names against original source papers.
+6. Record evidence and reviewer decisions for every alias merge.
+
+This is an initial reconciliation pass, not a completed identity audit. The next work is to resolve the remaining high-frequency names first, then investigate less frequent and potentially stereochemically ambiguous entries.
